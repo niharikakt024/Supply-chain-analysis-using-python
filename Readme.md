@@ -223,26 +223,16 @@ Analyzes supplier performance and quality.
 
 ---
   
-## Author
+## 👨‍💻 Author
+Niharika K T
 
-<div align="center">
-  <img src="assets/PYE.SVG" alt="Author Banner" style="width:100%; height:auto; border-radius: 8px;">
-</div>
+Aspiring Data Analyst | Power BI | SQL | Excel | Python | Data Visualization
 
-**Author**: [Pavan Yellathakota]  
-**Date**: April 2025  
+📧 Email: niharikakt024@gmail.com
+🔗 LinkedIn: www.linkedin.com/in/niharika-k-t-8a1a2728a
+💻 GitHub: https://github.com/niharikakt024
 
----
-
-## Contact Information
-
-You can reach out to me through the following channels:
-
-- **Email**: [pavanyellathakota@gmail.com](mailto:pavanyellathakota@gmail.com)
-- **LinkedIn**: [Pavan Yellathakota](https://www.linkedin.com/in/pavanyellathakota/)
-
-For more projects and resources, check out:
-
+⭐ If you find this project useful, consider giving the repository a star!
 - **GitHub**: [Pavan Yellathakota](https://github.com/PavanYellathakota)
 - **Portfolio**: [pye.pages.dev](https://pye.pages.dev)
 
